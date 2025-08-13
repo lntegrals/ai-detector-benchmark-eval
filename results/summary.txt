@@ -1,0 +1,26 @@
+Overall AUC (combo): 0.830
+AUC (ppl_inv): 0.264
+AUC (emb): 0.979
+
+Label counts:
+      ai  n=60
+   human  n=55
+
+AUC by paraphrase_level:
+       heavy  auc=nan  n=15
+        none  auc=0.841  n=100
+
+AUC by language:
+          en  auc=0.887  n=95
+      es->en  auc=0.733  n=20
+
+AUC by domain:
+   narrative  auc=0.790  n=27
+      policy  auc=0.821  n=39
+        stem  auc=0.920  n=49
+
+Best threshold by Youden's J (max TPR−FPR):
+  threshold=0.504783  precision=0.776  recall=0.750  F1=0.763  accuracy=0.757  TPR=0.750  FPR=0.236
+
+Best threshold by F1:
+  threshold=0.450435  precision=0.722  recall=0.867  F1=0.788  accuracy=0.757  TPR=0.867  FPR=0.364

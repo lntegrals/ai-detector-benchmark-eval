@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+transformers
+sentence-transformers
+langdetect
+torch
