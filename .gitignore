@@ -7,3 +7,6 @@ venv/
 .env.*
 .ipynb_checkpoints/
 *.log
+dist/
+build/
+node_modules/
